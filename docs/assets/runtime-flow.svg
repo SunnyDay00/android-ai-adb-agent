@@ -1,0 +1,92 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">AI 控制安卓手机运行流程</title>
+  <desc id="desc">Codex 作为大脑，ADB 和脚本作为手脚，XML 和截图视觉作为眼睛，形成观察、思考、行动、校验闭环。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F7FAFC"/>
+      <stop offset="1" stop-color="#EEF6F3"/>
+    </linearGradient>
+    <linearGradient id="brain" x1="82" y1="120" x2="392" y2="286" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#263238"/>
+      <stop offset="1" stop-color="#455A64"/>
+    </linearGradient>
+    <linearGradient id="eye" x1="446" y1="120" x2="756" y2="286" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#14B8A6"/>
+    </linearGradient>
+    <linearGradient id="hand" x1="810" y1="120" x2="1120" y2="286" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B45309"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0F172A" flood-opacity="0.14"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="720" rx="32" fill="url(#bg)"/>
+  <text x="600" y="68" text-anchor="middle" font-family="Inter, Microsoft YaHei, Arial, sans-serif" font-size="34" font-weight="800" fill="#0F172A">AI 控制安卓手机：眼睛、手脚、大脑闭环</text>
+  <text x="600" y="104" text-anchor="middle" font-family="Inter, Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#475569">Codex 负责决策，脚本负责压缩观察与安全执行，ADB 连接真实设备</text>
+
+  <g filter="url(#shadow)">
+    <rect x="82" y="130" width="310" height="156" rx="22" fill="url(#brain)"/>
+    <text x="118" y="178" font-family="Inter, Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="800" fill="white">🧠 大脑</text>
+    <text x="118" y="215" font-family="Inter, Microsoft YaHei, Arial, sans-serif" font-size="18" fill="#E2E8F0">Codex / AI Agent</text>
+    <text x="118" y="246" font-family="Inter, Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#CBD5E1">理解目标、规划步骤、判断风险</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="446" y="130" width="310" height="156" rx="22" fill="url(#eye)"/>
+    <text x="482" y="178" font-family="Inter, Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="800" fill="white">👁 眼睛</text>
+    <text x="482" y="215" font-family="Inter, Microsoft YaHei, Arial, sans-serif" font-size="18" fill="#ECFEFF">adb_probe + screen_vision</text>
+    <text x="482" y="246" font-family="Inter, Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#CCFBF1">XML 快速识别，截图视觉兜底</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="810" y="130" width="310" height="156" rx="22" fill="url(#hand)"/>
+    <text x="846" y="178" font-family="Inter, Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="800" fill="white">🦾 手脚</text>
+    <text x="846" y="215" font-family="Inter, Microsoft YaHei, Arial, sans-serif" font-size="18" fill="#FFF7ED">项目内 ADB</text>
+    <text x="846" y="246" font-family="Inter, Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#FFEDD5">点击、滑动、输入、返回、清后台</text>
+  </g>
+
+  <path d="M392 208 C420 208 418 208 446 208" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M756 208 C784 208 782 208 810 208" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="94" y="380" width="224" height="128" rx="18" fill="#FFFFFF"/>
+    <text x="124" y="424" font-family="Inter, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A">1. Observe</text>
+    <text x="124" y="458" font-family="Inter, Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#475569">获取 XML / 截图</text>
+    <text x="124" y="486" font-family="Inter, Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#64748B">返回紧凑 JSON</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="360" y="380" width="224" height="128" rx="18" fill="#FFFFFF"/>
+    <text x="390" y="424" font-family="Inter, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A">2. Think</text>
+    <text x="390" y="458" font-family="Inter, Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#475569">判断页面与目标差距</text>
+    <text x="390" y="486" font-family="Inter, Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#64748B">敏感操作先暂停</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="626" y="380" width="224" height="128" rx="18" fill="#FFFFFF"/>
+    <text x="656" y="424" font-family="Inter, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A">3. Act</text>
+    <text x="656" y="458" font-family="Inter, Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#475569">执行一个最小动作</text>
+    <text x="656" y="486" font-family="Inter, Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#64748B">tap / swipe / input</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="892" y="380" width="224" height="128" rx="18" fill="#FFFFFF"/>
+    <text x="922" y="424" font-family="Inter, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="800" fill="#0F172A">4. Verify</text>
+    <text x="922" y="458" font-family="Inter, Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#475569">重新观察确认结果</text>
+    <text x="922" y="486" font-family="Inter, Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#64748B">成功、重试或询问</text>
+  </g>
+
+  <path d="M318 444 H360" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M584 444 H626" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M850 444 H892" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M1004 508 C1004 604 206 604 206 508" stroke="#334155" stroke-width="3" stroke-dasharray="8 8" marker-end="url(#arrow)"/>
+
+  <rect x="112" y="580" width="976" height="70" rx="18" fill="#0F172A"/>
+  <text x="600" y="620" text-anchor="middle" font-family="Inter, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">安全边界：不绕过验证码、人脸、支付、安全风控；登录/授权/删除/下单等操作必须人工确认</text>
+</svg>

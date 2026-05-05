@@ -1,0 +1,4 @@
+interface:
+  display_name: "Android ADB Operator"
+  short_description: "ADB-driven Android UI operation workflow"
+  default_prompt: "Use $android-adb-operator to operate my authorized Android device through observe-think-act-verify ADB steps."

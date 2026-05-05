@@ -1,0 +1,6 @@
+.secrets/
+artifacts/
+screen.png
+window.xml
+__pycache__/
+*.pyc
